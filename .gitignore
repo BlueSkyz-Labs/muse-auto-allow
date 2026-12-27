@@ -7,3 +7,4 @@ Thumbs.db
 .verify*/
 scratch/.audit/
 .verify*
+test-results/
