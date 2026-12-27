@@ -51,6 +51,9 @@ stay manual.
 
 ## 4. Verified release pipeline (the only acceptable evidence path)
 
+Before a commit that changes a screen or a click rule: skill `verify` (`.claude/skills/verify/SKILL.md`) opens the real
+extension and tries to break it. Say what you saw in the PR. It comes before this pipeline and replaces no step of it.
+
 1. Full battery on the exact tree: `lint` → `background-unit` → `import-security` →
    `yolo-ux-unit` → `e2e` → `followup-e2e` → `mission-e2e` → `lang-switch-e2e` → `codex-e2e` →
    `bench/experience --only=assert`; capture exit codes **without pipes**.
